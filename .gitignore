@@ -1,0 +1,39 @@
+# Local build products and generated diagnostics
+/build/
+*.3dsx
+*.elf
+*.smdh
+*.map
+*.cia
+*.o
+*.d
+*.log
+__pycache__/
+*.pyc
+# Never commit the release owner directory or private keys/tokens.
+StereoLab-release-owner/
+release-private.pem
+*.key
+.env*
+.dev.vars*
+owner.json
+community_auth.txt
+community_auth.txt.*
+# SD card runtime/user data (factory defaults under romfs/factory are tracked).
+/sdmc:/
+/share_diagnostics_out/
+/node_modules/
+.wrangler/
+
+# Local maintainer/backend data and fonts
+/cloudflare-studio/
+/user_settings_reference/
+*.pem
+*.p12
+*.pfx
+*.otf
+*.ttf
+*.woff
+*.woff2
+/exports/
+/cache/

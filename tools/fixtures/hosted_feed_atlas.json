@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "revision": 2,
+  "posts": [
+    {
+      "id": "test-001",
+      "title": "Connection test",
+      "nickname": "StereoLab Test",
+      "image": "images/test-001.jpg",
+      "width": 640,
+      "height": 480,
+      "format": "jpeg",
+      "bytes": 22637,
+      "sha256": "fce59471c1bf3e899d009d805c82eb850efb67bb7974213d4ac34ae54cbcd5f1",
+      "likes": 0
+    }
+  ],
+  "atlas": {
+    "id": "library-atlas",
+    "title": "Library atlas",
+    "nickname": "StereoLab",
+    "image": "images/atlas-7d5f35c43b178037.jpg",
+    "width": 512,
+    "height": 512,
+    "format": "jpeg",
+    "bytes": 6402,
+    "sha256": "7d5f35c43b178037c6b339d283523e8bdf91a95d972ccc195b918dc0a28b2cbb"
+  }
+}

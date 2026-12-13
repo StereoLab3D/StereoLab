@@ -1,0 +1,6 @@
+/* Full-width top-screen notification ribbon using a 32x25 slice of the
+   supplied 400x25 texture. Draw after scene in both eyes (screen plane). */
+static void slr_layer(const SLNotice*n,bool splash){if(n->shown<=0||!n->text[0])return;float t=n->shown,tween=t*t*(3-2*t),y=240-25*tween;
+ if(slfilm_loadArt()){Tex3DS_SubTexture sub={32,25,(splash?40.5f:1.5f)/128,1-80.5f/128,(splash?71.5f:32.5f)/128,1-104.5f/128};C2D_Image im={&slfilm_art,&sub};C2D_DrawImageAt(im,0,y,.9995f,NULL,400.f/32.f,1);}else C2D_DrawRectSolid(0,y,.9995f,400,25,splash?C2D_Color32(80,80,80,255):C2D_Color32(55,96,119,255));
+ C2D_TextParse(&textObj,textBuf,n->text);C2D_TextOptimize(&textObj);float width=0,height=0;C2D_TextGetDimensions(&textObj,.40f,.40f,&width,&height);float scale=.40f*fminf(1,380/fmaxf(1,width));C2D_DrawText(&textObj,C2D_WithColor,200-width*scale/.80f,y+6,.9999f,scale,scale,C2D_Color32(255,255,255,255));}
+static void slr_draw(bool splash){if(slr_front.shown<=0&&slr_back.shown<=0)return;C2D_Flush();C3D_SetScissor(GPU_SCISSOR_DISABLE,0,0,0,0);C3D_DepthTest(false,GPU_ALWAYS,GPU_WRITE_COLOR);C3D_CullFace(GPU_CULL_NONE);C3D_AlphaTest(false,GPU_ALWAYS,0);slr_layer(&slr_back,splash);slr_layer(&slr_front,splash);C2D_Flush();}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "revision": 1,
+  "posts": [
+    {
+      "id": "test-001",
+      "title": "Connection test",
+      "nickname": "StereoLab Test",
+      "image": "images/test-001.jpg",
+      "width": 640,
+      "height": 480,
+      "format": "jpeg",
+      "bytes": 22637,
+      "sha256": "fce59471c1bf3e899d009d805c82eb850efb67bb7974213d4ac34ae54cbcd5f1"
+    }
+  ]
+}
