@@ -5,7 +5,7 @@
 - Stereoscopic photo gallery with adjustable grid sizes, date grouping, favorites and hidden photos.
 - Image editing with convergence, crop, pan, color adjustments, presets and an export confirmation preview.
 - JPEG and MPO exports, including Nintendo Camera-compatible MPOs.
-- Compatible 3DS camera video playback and frame capture.
+- Compatible 3DS camera video playback and frame-by-frame scrubbing.
 - Local Wi-Fi photo sharing through QR codes.
 - Social Feed, photo submissions, comments, likes and Inbox.
 - Customizable animated stereoscopic wallpapers, including biomes and procedural effects.

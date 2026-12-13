@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/screenshots/stereolab-logo.png" width="270" alt="StereoLab">
+</p>
+
 # StereoLab
 
 A 3D photo gallery and editor for the Nintendo 3DS.
@@ -17,11 +21,17 @@ StereoLab lets you adjust the depth and colors of your photos, watch your old 3D
 - Browse your 3D photos with adjustable gallery sizes, date filters, favorites and hidden photos.
 - Adjust convergence, crop, pan and edit colors without changing the original photo.
 - Save presets and export JPEG or MPO files, with a preview before saving.
-- Watch compatible 3DS camera videos and capture individual frames.
+- Watch compatible 3DS camera videos with playback and frame-by-frame scrubbing.
 - Share photos with a phone or computer over local Wi-Fi using a QR code.
 - Browse and share photos in the Social Feed, with comments and likes.
 - Customize animated stereoscopic wallpapers and the look of the app.
 - Check for software updates from within StereoLab.
+
+## Social Feed
+
+Pull the Social Feed ribbon to browse online galleries of 3D photos, leave likes and comments, or submit your own pictures. Photos can be viewed in a little stereoscopic room, and you can cache galleries for later browsing. There are also community announcements and a few unlockable wallpaper effects.
+
+You can browse without an account; a nickname is needed to post and interact. Submissions and comments are reviewed before they appear publicly. For more on browsing, uploading and offline storage, see the [Social Feed section of the user guide](docs/USER_GUIDE.md#social-feed).
 
 ## Wallpapers
 
@@ -48,10 +58,19 @@ You do not need a Social Feed account to use the gallery or edit your own photos
 
 ## A few things to know
 
-- Standard MPO exports retain the cropped aspect ratio. Nintendo Camera-compatible MPO exports use a 640 × 480 canvas, so widescreen photos may have black bars baked in.
-- Hidden photos are hidden within StereoLab, not encrypted or removed from the Nintendo Camera app.
-- QR sharing uses your local network. Only share on networks you trust; original files can include photo metadata.
-- If online features have trouble connecting, check your console's date and time. A timezone-related HTTPS issue is still being investigated.
+- Some of the Home menu icons are for tools that aren't finished yet, including the camera, lenses, filters and creation studios.
+- Video frame capture and video editing are not available yet.
+- You can only share one photo at a time through QR sharing.
+- StereoLab can't delete original non-StereoLab photos.
+- I haven't tested this release on an Old 3DS or Old 2DS yet.
+
+## What's next
+
+There are still a few things I'd like to add: a camera with creative filters and lenses, tools for making 3D images (including cutouts, meshes and depth maps), video frame capture and editing, and sharing more than one photo at a time. I'd also like to add a metadata editor, wiggle GIF tools and improve performance on older 3DS models. Some of these already have a place in the Home menu, but they aren't ready yet.
+
+## User guide
+
+For a walkthrough of the gallery, editor, exports, video player, wallpapers, Social Feed and settings, see [Using StereoLab](docs/USER_GUIDE.md). The guide also includes button shortcuts and explains the different options.
 
 ## Building from source
 
