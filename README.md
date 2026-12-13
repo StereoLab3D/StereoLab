@@ -10,6 +10,8 @@ I've found myself taking my 3DS places capturing cool stereoscopic shots, but th
 
 StereoLab lets you adjust the depth and colors of your photos, watch your old 3DS videos, and share pictures without taking out your SD card. There are also animated wallpapers, a Social Feed for sharing photos with other 3DS users, and a few things to discover along the way.
 
+***AI was used to assist with programming and code. All UI and art are hand-made.***
+
 <p align="center">
   <img src="docs/screenshots/photo-gallery.png" width="260" alt="StereoLab photo gallery">
   <img src="docs/screenshots/image-editor.png" width="260" alt="StereoLab image editor">
