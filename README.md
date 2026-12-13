@@ -6,7 +6,7 @@
 
 A 3D photo gallery and editor for the Nintendo 3DS.
 
-I've found myself taking my 3DS places capturing cool stereoscopic shots, but there was nowhere for me to share them, and nowhere for me to see what other people have made.
+I've found myself taking my 3DS places capturing cool stereoscopic shots, but there was nowhere for me to share them, and nowhere for me to appreciate what others have captured.
 
 StereoLab lets you adjust the depth and colors of your photos, watch your old 3DS videos, and share pictures without taking out your SD card. There are also animated wallpapers, a Social Feed for sharing photos with other 3DS users, and a few things to discover along the way.
 
@@ -50,7 +50,7 @@ A little extra for the home screen. You can change the colors and settings of th
   <img src="docs/screenshots/home-lattice.png" width="250" alt="Lattice wallpaper">
 </p>
 
-The GIFs alternate between the two eyes to give an idea of the depth on a regular screen. Some home menu tools shown here are still in development.
+Some home menu tools shown here are still in development.
 
 ## Installation
 
