@@ -6,7 +6,7 @@
 
 A 3D photo gallery and editor for the Nintendo 3DS.
 
-I wanted a reason to use the 3DS cameras more often, so I started making a little app for viewing and editing 3D photos. It grew quite a bit from there.
+I've found myself taking my 3DS places capturing cool stereoscopic shots, but there was nowhere for me to share them, and nowhere for me to see what other people have made.
 
 StereoLab lets you adjust the depth and colors of your photos, watch your old 3DS videos, and share pictures without taking out your SD card. There are also animated wallpapers, a Social Feed for sharing photos with other 3DS users, and a few things to discover along the way.
 
@@ -25,11 +25,11 @@ StereoLab lets you adjust the depth and colors of your photos, watch your old 3D
 - Share photos with a phone or computer over local Wi-Fi using a QR code.
 - Browse and share photos in the Social Feed, with comments and likes.
 - Customize animated stereoscopic wallpapers and the look of the app.
-- Check for software updates from within StereoLab.
+- Check for software updates from within StereoLab, and install them.
 
 ## Social Feed
 
-Pull the Social Feed ribbon to browse online galleries of 3D photos, leave likes and comments, or submit your own pictures. Photos can be viewed in a little stereoscopic room, and you can cache galleries for later browsing. There are also community announcements and a few unlockable wallpaper effects.
+Pull the Social Feed ribbon to browse online galleries of 3D photos, leave likes and comments, or submit your own pictures. Online photos can be viewed and cached for later browsing. There are also community announcements and a few unlockable wallpaper effects.
 
 You can browse without an account; a nickname is needed to post and interact. Submissions and comments are reviewed before they appear publicly. For more on browsing, uploading and offline storage, see the [Social Feed section of the user guide](docs/USER_GUIDE.md#social-feed).
 
@@ -58,7 +58,7 @@ You do not need a Social Feed account to use the gallery or edit your own photos
 
 ## A few things to know
 
-- Some of the Home menu icons are for tools that aren't finished yet, including the camera, lenses, filters and creation studios.
+- Some of the Home menu icons are for tools that aren't finished yet, including the camera, lenses, filters and creation studios. (Some icons are missing and haven't been illustrated yet.)
 - Video frame capture and video editing are not available yet.
 - You can only share one photo at a time through QR sharing.
 - StereoLab can't delete original non-StereoLab photos.
@@ -66,7 +66,7 @@ You do not need a Social Feed account to use the gallery or edit your own photos
 
 ## What's next
 
-There are still a few things I'd like to add: a camera with creative filters and lenses, tools for making 3D images (including cutouts, meshes and depth maps), video frame capture and editing, and sharing more than one photo at a time. I'd also like to add a metadata editor, wiggle GIF tools and improve performance on older 3DS models. Some of these already have a place in the Home menu, but they aren't ready yet.
+Things I want to add: a camera with creative filters and lenses, tools for making 3D images (including cutouts, meshes and depth maps), video frame capture and editing, and sharing more than one photo at a time. I'd also like to add a metadata editor, wiggle GIF tools and improve performance on older 3DS models. I have no idea if some of these ideas are possible, but it gives you an idea of the scope for this project.
 
 ## User guide
 
