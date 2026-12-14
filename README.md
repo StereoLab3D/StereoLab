@@ -1,6 +1,17 @@
 <p align="center">
   <img src="docs/screenshots/stereolab-logo.png" width="270" alt="StereoLab">
 </p>
+<p align="center">
+  <a href="https://github.com/StereoLab3D/StereoLab/releases/latest">
+    <img src="https://img.shields.io/badge/Download-StereoLab-4285B4?style=for-the-badge&logo=github&logoColor=white" alt="Download StereoLab">
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/USER_GUIDE.md">User Guide</a> ·
+  <a href="BUILDING.md">Build from Source</a> ·
+  <a href="https://github.com/StereoLab3D/StereoLab/issues">Report a Bug</a>
+</p>
 
 # StereoLab
 
